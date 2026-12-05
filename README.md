@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Avsarmarg Student Career Platform
 
 A responsive PHP + MySQL starter website with:
@@ -36,3 +37,6 @@ A responsive PHP + MySQL starter website with:
 - Configure HTTPS, strong database credentials, backups, rate limiting, email verification and production error logging before deployment.
 - Change the database credentials in `config/config.php`.
 - The challenge date and content are editable in `index.php` and `dashboard.php`.
+=======
+# Intership
+>>>>>>> f98be1961f58aa8cc4bb774d61f5812e884da815
